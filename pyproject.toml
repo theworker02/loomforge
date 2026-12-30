@@ -4,7 +4,7 @@ version = "3.5"
 description = "Simulation-led engineering prototype for LoomForge"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "Proprietary"
+license = "MIT"
 license-files = ["LICENSE", "NOTICE.md"]
 authors = [{name = "theworker02 and Magnexis"}]
 keywords = ["engineering", "simulation", "wire-harness", "connector", "manufacturing"]
